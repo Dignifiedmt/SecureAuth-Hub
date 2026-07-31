@@ -1,0 +1,6 @@
+{
+  "name": "SecureAuth Hub",
+  "description": "Modern full-stack authentication platform featuring JWT security, bcrypt password hashing, MongoDB integration, protected user profile, and an interactive API & token inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
